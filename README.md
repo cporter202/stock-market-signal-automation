@@ -113,6 +113,7 @@ These are reference stages, not delivery guarantees. Use the actual publication 
 | [Python receiver](examples/python-webhook-receiver/README.md) | Flask receiver example |
 | [Discord formatter](examples/discord-formatter/README.md) | Format event rows as alerts |
 | [AI prompt builder](examples/ai-agent-prompt-builder/README.md) | Summarize without inventing confirmations or fills |
+| [Crowd attention](examples/crowd-attention/README.md) | Add mention counts and mood for research watchlist tickers |
 | [Risk sizing calculator](examples/risk-sizing-calculator/README.md) | Generic sizing arithmetic, not an account recommendation |
 | [Simple dashboard](examples/simple-dashboard/README.md) | Preview fictional payloads locally |
 | [Sheets logger](examples/google-sheets-logger/README.md) | Plan your event journal |
